@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 284393e563d8d624f9e661de2d0257ac, type: 3}
+  m_Name: SpawnSettings
+  m_EditorClassIdentifier: Assembly-CSharp::ZooWorld.Game.SpawnSettings
+  _spawnInterval:
+    min: 1
+    max: 2
+  _entities:
+  - {fileID: 11400000, guid: 80449c2748ea9c44591c192a1d7549c0, type: 2}
+  - {fileID: 11400000, guid: ba31b6ac0d6fec64db64831ed51cce02, type: 2}

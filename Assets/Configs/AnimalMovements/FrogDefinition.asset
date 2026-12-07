@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5d06899e06f831429cd89ddf92d43aa, type: 3}
+  m_Name: FrogDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::ZooWorld.Game.AnimalDefinition
+  _name: Frog
+  _type: 0
+  _prefab: {fileID: 4612159358292791901, guid: 7150a2cf13dbe2a40be7638514ac94b1, type: 3}
+  _movement:
+    rid: 344871884622397615
+  references:
+    version: 2
+    RefIds:
+    - rid: 344871884622397615
+      type: {class: JumpMovement, ns: ZooWorld.Game, asm: ZooWorld.Game}
+      data:
+        _interval:
+          min: 1.5
+          max: 1.5
+        _distance:
+          min: 2.5
+          max: 2.5
+        _height: 0.7
+        _returnJitterDegrees: 15
+        _rotationSpeed: 720
